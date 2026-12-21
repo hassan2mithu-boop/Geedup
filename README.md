@@ -8,3 +8,5 @@ https://lattafa-de.com/
 https://lattafa-de.com/lattafa-asad/
 # lattafa khamrah
 https://lattafa-de.com/lattafa-khamrah/
+# Lattafa Eclaire
+https://lattafa-de.com/lattafa-eclaire/
