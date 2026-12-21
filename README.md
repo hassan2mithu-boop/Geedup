@@ -6,3 +6,5 @@ https://lattafa-de.com/
 # Lattafa Asad
 
 https://lattafa-de.com/lattafa-asad/
+# lattafa khamrah
+https://lattafa-de.com/lattafa-khamrah/
