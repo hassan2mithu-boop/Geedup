@@ -10,3 +10,5 @@ https://lattafa-de.com/lattafa-asad/
 https://lattafa-de.com/lattafa-khamrah/
 # Lattafa Eclaire
 https://lattafa-de.com/lattafa-eclaire/
+# Lattafa Badee Al Oud
+https://lattafa-de.com/lattafa-badee-al-oud/
